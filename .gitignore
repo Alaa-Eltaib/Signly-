@@ -1,0 +1,22 @@
+# Ignore virtual environment
+venv/
+.venv/
+
+# VSCode settings
+.vscode/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Model checkpoints or weights
+*best(2).pt
+*.pth
+
+# Environment variables
+.env
+
+# System files (macOS/Windows)
+.DS_Store
+Thumbs.db
