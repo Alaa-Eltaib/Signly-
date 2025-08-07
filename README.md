@@ -8,10 +8,10 @@
 
 - ✋ Real-time hand detection using YOLO.
 - 🦴 Hand landmarks visualization with MediaPipe.
-- 🔤 Letter classification with a trained MobileNetV2 model on the **GB ArSL** dataset.
+- 🔤 Letter classification with a trainedmodel on the **RGB ArSL** dataset.
 - 🟩 Green bounding box around detected hands.
 - 🧠 Arabic text enhancement using `google-generativeai`.
-- 🔊 Text-to-speech via **ElevenLabs** API.
+- 🔊 Text-to-speech via **google-generativeai** API.
 - 📷 Live webcam feed.
 - ⚡ Built with **Streamlit** for the frontend interface.
 
